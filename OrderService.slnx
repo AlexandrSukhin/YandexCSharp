@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EventsApi.Test/EventsApi.Test.csproj" Id="38a1a600-2629-4091-8995-c4f58e55650f" />
+  <Project Path="EventsApi/EventsApi.csproj" />
+</Solution>
